@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Pratheesh Kumar - Portfolio</title>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="design.css" />
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header>
+        <nav class="container">
+            <a href="#home" class="nav-logo">Pratheesh Kumar</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="mobile-menu-button">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                     xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#about" onclick="closeMenu()">About</a>
+            <a href="#skills" onclick="closeMenu()">Skills</a>
+            <a href="#projects" onclick="closeMenu()">Projects</a>
+            <a href="#contact" onclick="closeMenu()">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container about-section">
+                <h1 class="section-title">About Me</h1>
+                <p class="about-text">
+                    My name is Pratheesh Kumar, and I am a 2nd-year BCA student at A.M. Jain College. I am passionate about technology and problem-solving, and I am continuously expanding my knowledge in various programming languages and computer fundamentals.
+                </p>
+                <a href="#contact" class="cta-button">Get In Touch</a>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card"><h3 class="python-color">Python</h3></div>
+                    <div class="skill-card"><h3 class="cpp-color">C++</h3></div>
+                    <div class="skill-card"><h3 class="data-structures-color">Data Structures</h3></div>
+                    <div class="skill-card"><h3 class="java-color">Java</h3></div>
+                    <div class="skill-card"><h3 class="html-color">HTML</h3></div>
+                    <div class="skill-card"><h3 class="fundamentals-color">Fundamentals</h3></div>
+                    <div class="skill-card"><h3 class="problem-solving-color">Problem Solving</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="container">
+                <h2 class="section-title">My Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>1. To-Do List App</h3>
+                        <p>A simple and interactive web application built with HTML, CSS, and JavaScript. This project demonstrates skills in front-end development, DOM manipulation, and handling user input.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <h3>2. Student Management System</h3>
+                        <p>A console-based application developed using C++ and data structures. It allows for managing student records, showcasing OOP and data handling.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">C++</span>
+                            <span class="project-tag">Data Structures</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <h3>3. Basic Calculator</h3>
+                        <p>A desktop app built with Java that performs basic arithmetic operations. It features a simple graphical user interface.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Java</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Contact Me</h2>
+                <div class="contact-form-container">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <div style="display: flex; justify-content: flex-end;">
+                            <button type="submit" class="form-submit-button">Send Message</button>
+                        </div>
+                    </form>
+                    <div id="form-message" class="form-message"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Pratheesh Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Link to external JS -->
+    <script src="function.js"></script>
+</body>
+</html>
